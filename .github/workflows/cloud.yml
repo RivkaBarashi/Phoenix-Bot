@@ -23,7 +23,7 @@ on:
 
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # ubuntu-latest עבר ל-26.04, ו-Playwright 1.55 לא תומך בו (הריצה נכשלה בהתקנת הדפדפן)
     strategy:
       fail-fast: false
       matrix:
